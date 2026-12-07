@@ -1,0 +1,15 @@
+fastapi<1.0,>=0.110
+uvicorn[standard]<1.0,>=0.27
+pydantic<3.0,>=2.6
+pydantic-settings<3.0,>=2.2
+sqlalchemy<3.0,>=2.0
+psycopg[binary]<4.0,>=3.1
+httpx<1.0,>=0.27
+anthropic>=0.40
+
+[dev]
+pytest>=8.0
+pytest-asyncio>=0.23
+ruff>=0.4
+mypy>=1.9
+pre-commit>=3.7
